@@ -3,6 +3,7 @@
 // This program only checks that list and copies it to the output directory, byte for
 // byte, so the grader can read it back. It uses no network, no clock, and no files
 // outside the repository, so repeated runs write identical bytes.
+// The four posts quote, in order, pool posts 2130763620006973748, 2130763312912814529, 2130624765668794682, 2130624450911736060.
 
 import { copyFileSync, mkdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
